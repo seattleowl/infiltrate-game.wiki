@@ -7,7 +7,7 @@
 $      #
 ########
 ```
-New tiles:
+New tiles:<br>
 `#` Wall<br>
 `@` Player robot<br>
 `$` Endpoint (Get the player here to complete the level)
