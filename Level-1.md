@@ -17,7 +17,9 @@ If you've ever used [Scratch](scratch.mit.edu), a function is like a "my block" 
 
 We can run them like so:
 
-```func(parameter1, parameter2)```
+```function_name(parameter1, parameter2)```
+
+A parameter is a value we can pass to the function. It could be text (a string), a number (an integer), or a true or false (boolean).
 
 In Infiltrate we can use the following functions to move our robot (`@`):
 
