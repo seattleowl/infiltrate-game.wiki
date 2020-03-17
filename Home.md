@@ -1,4 +1,4 @@
-# Welcome to the Infiltrate wiki!
+# Welcome to the Infiltrate wiki and guide book!
 
 Useful links --->
 
