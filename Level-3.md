@@ -44,7 +44,7 @@ A string. This is a piece of text surrounded by quotes (Double or single), like 
 
 `let number_of_cats = 2`<br>
 A number. It's really just a number typed out.
-There's nothing else to say except that there really cute.
+There's nothing else to say except that they're really cute.
 
 `let can_fly = false`<br>
 A boolean. This is either true or false, like yes or no.<br>
