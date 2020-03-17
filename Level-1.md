@@ -43,7 +43,7 @@ The `spaces` in between the parentheses means it is a parameter, and the `int` m
 So to move right 10 spaces we would write:<br>
 `player.right(10)`
 
-Finally, press enter twice in a row to run your program, and a third time to continue.
+Finally, press enter twice in a row to run your program, and a third time to continue.<br>
 See if you can finish it your self!
 
-[Level 2 -->](https://github.com/seattleowl/infiltrate-game/wiki/Level-2)
+[[Level 2 ->|Level 2]]
