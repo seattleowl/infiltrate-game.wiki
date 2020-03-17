@@ -31,7 +31,7 @@ level.get(tile.door)[3].open()
 
 Simple, yes, but if we ever need to access them again, we would have to write `level.get()` again, and each time it creates another Door object for each one.<br>
 So if you can help it, try to call `level.get()` only once for each tile type needed.
-Challenge your self to simplify our code farther, and then click the following to see the answer:
+Challenge your self to simplify our code farther, and then click the following to see our answer:
 
 <details>
 <summary>Challenge answer</summary>
