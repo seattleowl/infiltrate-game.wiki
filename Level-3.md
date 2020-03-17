@@ -39,20 +39,20 @@ There are five things that can go in a variable:
 * Or a more complex object
 
 Let me go over the first three:<br>
-`let name = "seattleowl"`
+`let name = "seattleowl"`<br>
 A string. This is a piece of text surrounded by quotes (Double or single), like a how a character speaks in a book.
 
-`let number_of_cats = 2`
+`let number_of_cats = 2`<br>
 A number. It's really just a number typed out.
 There's nothing else to say except that there really cute.
 
-`let can_fly = false`
+`let can_fly = false`<br>
 A boolean. This is either true or false, like yes or no.<br>
 Notice the absence of quotes, otherwise it would be a string. 
 
 Now for the object and the array.
 
-`let shopping_list = ["Apples", "Bananas", "Lettuce"]`
+`let shopping_list = ["Apples", "Bananas", "Lettuce"]`<br>
 An array or list is defined simply though two square brackets with any number of values separated by commas.
 You can access and set each item by its index like so: (starting with 0)<br>
 `shopping_list[3] = "oranges"`<br>
@@ -63,7 +63,7 @@ You can access and set each item by its index like so: (starting with 0)<br>
   can_fly: false,
   shopping_list: ["Apples", "Bananas", "Lettuce"]
 }
-```
+```<br>
 This ones a bit more complex. Think of an object like a box of multiple boxes, where you can access each box by its name, like so:<br>
 `myself.shopping_list.push()`
 The boxes can also be functions, as you can see.<br>
