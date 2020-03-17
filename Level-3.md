@@ -85,7 +85,7 @@ _`type`_: The type of tile to search for. All tile types are under the `tile` ob
 Ok, That first _`type[]`_ means it returns a list (`...[]`) of the type of tiles you passed in (`type`).<br>
 Returning something means it compiles to that value, so `level.get(tile.door)` turns into `[Door, Door...]`.
 
-To get a door, you pass in `tile.door` and a player is `tile.player`. Actually player is set to level.get(tile.player)[0] at the start of the level.
+To get a door, you pass in `tile.door` and a player is `tile.player`. Actually the `player` variable is set to level.get(tile.player)[0] at the start of the level.
 
 And, to open a door you can use its `.open()` method. (Another word for function.)
 
