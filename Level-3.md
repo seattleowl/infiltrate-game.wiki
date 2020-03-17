@@ -57,13 +57,14 @@ An array or list is defined simply though two square brackets with any number of
 You can access and set each item by its index like so: (starting with 0)<br>
 `shopping_list[3] = "oranges"`<br>
 
-```let myself = {
+```
+let myself = {
   name: "seattleowl",
   number_of_cats: 2,
   can_fly: false,
   shopping_list: ["Apples", "Bananas", "Lettuce"]
 }
-```<br>
+```
 This ones a bit more complex. Think of an object like a box of multiple boxes, where you can access each box by its name, like so:<br>
 `myself.shopping_list.push()`
 The boxes can also be functions, as you can see.<br>
