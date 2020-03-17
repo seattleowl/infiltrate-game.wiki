@@ -55,7 +55,7 @@ Now for the object and the array.
 `let shopping_list = ["Apples", "Bananas", "Lettuce"]`<br>
 An array or list is defined simply though two square brackets with any number of values separated by commas.
 You can access and set each item by its index like so: (starting with 0)<br>
-`shopping_list[3] = "oranges"`<br>
+`shopping_list[2] = "oranges"`<br>
 
 ```
 let myself = {
@@ -91,7 +91,7 @@ And, to open a door you can use its `.open()` method. (Another word for function
 
 So, to open that door we would write:<br>
 ```
-let door = level.get(tile.door)
+let door = level.get(tile.door)[0]
 door.open()
 ```
 Try to solve it. I bet you can!
