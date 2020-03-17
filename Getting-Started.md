@@ -13,5 +13,5 @@ To run Infiltrate, navigate to the zip you downloaded in your terminal and type 
 And that's it.
 Go stop EVIL!
 
-Start the guide 
+[Start the guide](https://github.com/seattleowl/infiltrate-game/wiki/Level-1)
 
