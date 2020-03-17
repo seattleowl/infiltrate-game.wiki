@@ -46,4 +46,4 @@ So to move right 10 spaces we would write:<br>
 Finally, press enter twice in a row to run your program.
 See if you can finish it your self!
 
-[Level 2 -->](https:/https://github.com/seattleowl/infiltrate-game/wiki/Level-2)
+[Level 2 -->](https://github.com/seattleowl/infiltrate-game/wiki/Level-2)
