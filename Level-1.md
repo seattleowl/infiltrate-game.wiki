@@ -24,11 +24,14 @@ In Infiltrate we can use the following functions to move our robot (`@`):
 #### `player.right(`_`spaces: int`_`)`
 _`spaces`_: How many characters right to move
 
+
 #### `player.left(`_`spaces: int`_`)`
 _`spaces`_: How many characters left to move
 
+
 #### `player.up(`_`spaces: int`_`)`
 _`spaces`_: How many characters up to move
+
 
 #### `player.down(`_`spaces: int`_`)`
 _`spaces`_: How many charecters down to move
