@@ -14,7 +14,7 @@ we're going to need to hack that door.
 
 But before we do I'm going to go in depth about JavaScript variables and value types.
 
-**If you already know a little JS then please skip to Part 2**
+**If you already know a little JS then please skip to [[Part 2|level-3#part-2]]**
 
 ## PART 1
 Alright.
