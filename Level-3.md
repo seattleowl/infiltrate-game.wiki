@@ -56,6 +56,8 @@ Now for the object and the array.
 An array or list is defined simply though two square brackets with any number of values separated by commas.
 You can access and set each item by its index like so: (starting with 0)<br>
 `shopping_list[2] = "oranges"`<br>
+You can also add new elements by typing:<br>
+`shopping_list.push("Soup Broth")`
 
 ```
 let myself = {
