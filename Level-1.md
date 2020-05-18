@@ -13,7 +13,7 @@ New tiles:<br>
 `$` Endpoint (Get the player here to complete the level)
 
 In JavaScript chunks of code are called functions.<br>
-If you've ever used [Scratch](scratch.mit.edu), a function is like a "my block" (and sometimes a regular block).
+If you've ever used [Scratch](https:///scratch.mit.edu), a function is like a "my block" (and sometimes a regular block).
 
 We can run them like so:
 
